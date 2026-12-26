@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f4f6f5;
+  color: #1d2723;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main { max-width: 860px; margin: 0 auto; padding: 32px 16px; }
+
+h1 { margin: 0 0 24px; font-size: 28px; }
+
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+
+textarea {
+  unicode-bidi: plaintext; /* her satır kendi dilinin yönünde: Arapça sağdan sola */
+  display: block;
+  width: 100%;
+  min-height: 360px;
+  padding: 12px;
+  border: 1px solid #84918b;
+  border-radius: 6px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+button {
+  margin-top: 16px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 6px;
+  background: #14694a;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { background: #0f5239; }
+
+textarea:focus-visible, button:focus-visible { outline: 3px solid #5aa98a; outline-offset: 2px; }
+
+.mesaj { margin: 0 0 16px; padding: 12px; border-radius: 6px; }
+.hata { background: #fbe6e4; color: #8a1c12; }
+.bilgi { background: #e0f0e9; color: #14503a; }
